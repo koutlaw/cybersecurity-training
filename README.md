@@ -18,8 +18,7 @@ Personal training repository for cybersecurity learning and skill development.
 - [Lab Checklist](checklists/lab-checklist.md)
 - [Free Learning Path](resources/free-path.md)
 - [Cybersecurity Glossary](resources/glossary.md)
-- [Astro Boy Deck](decks/Subatomik_Cybersecurity_Pivot_2027_AstroBoy.pptx)
-- [70s Anime Deck](decks/Subatomik_Cybersecurity_Pivot_2027_70sAnime.pptx)
+- [Astro Boy Deck](decks/Subatomik_Cybersecurity_2027_AstroBoy.pptx)
 
 ## Programs Overview
 
