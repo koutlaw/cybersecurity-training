@@ -9,7 +9,7 @@ Personal training repository for cybersecurity learning and skill development.
 - `/syllabus` — Year 1 and multi-year training plan
 - `/checklists` — Progress trackers and exam prep
 - `/pen-tests` — Notes, templates, and lab write-ups
-- `/resources` — Free learning paths, glossary, and references
+- `/resources` — Free learning paths, glossary, reading list, and references
 - `/decks` — Presentation decks outlining the plan
 
 ## Quick Links
@@ -18,6 +18,7 @@ Personal training repository for cybersecurity learning and skill development.
 - [Lab Checklist](checklists/lab-checklist.md)
 - [Free Learning Path](resources/free-path.md)
 - [Cybersecurity Glossary](resources/glossary.md)
+- [Reading List](resources/reading-list.md)
 - [Astro Boy Deck](decks/Subatomik_Cybersecurity_2027_AstroBoy.pptx)
 
 ## Programs Overview
