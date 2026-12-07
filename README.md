@@ -1,6 +1,6 @@
 # Cybersecurity Training
 
-Personal training repository for the 2027 career pivot into cybersecurity.
+Personal training repository for cybersecurity learning and skill development.
 
 **Author:** Kyle Outlaw / Subatomik  
 **Focus:** Foundations → Security+ → hands-on labs → first role → specialization
@@ -9,20 +9,21 @@ Personal training repository for the 2027 career pivot into cybersecurity.
 - `/syllabus` — Year 1 and multi-year training plan
 - `/checklists` — Progress trackers and exam prep
 - `/pen-tests` — Notes, templates, and lab write-ups
-- `/resources` — Free learning paths and references
-- `/decks` — Presentation decks outlining the pivot
+- `/resources` — Free learning paths, glossary, and references
+- `/decks` — Presentation decks outlining the plan
 
 ## Quick Links
 - [2027 Syllabus](syllabus/2027-syllabus.md)
 - [Security+ Checklist](checklists/security-plus-checklist.md)
 - [Lab Checklist](checklists/lab-checklist.md)
 - [Free Learning Path](resources/free-path.md)
-- [Astro Boy Pivot Deck](decks/Subatomik_Cybersecurity_Pivot_2027_AstroBoy.pptx)
-- [70s Anime Pivot Deck](decks/Subatomik_Cybersecurity_Pivot_2027_70sAnime.pptx)
+- [Cybersecurity Glossary](resources/glossary.md)
+- [Astro Boy Deck](decks/Subatomik_Cybersecurity_Pivot_2027_AstroBoy.pptx)
+- [70s Anime Deck](decks/Subatomik_Cybersecurity_Pivot_2027_70sAnime.pptx)
 
 ## Programs Overview
 
-Key programs and resources for the 2027 cybersecurity pivot. Costs and enrollment status as of late 2026 (verify current pricing before purchasing).
+Key programs and resources for the 2027 cybersecurity learning path. Costs and enrollment status as of late 2026 (verify current pricing before purchasing).
 
 | Program | Cost | Enrollment / Access | Notes |
 |---------|------|---------------------|-------|
@@ -32,7 +33,6 @@ Key programs and resources for the 2027 cybersecurity pivot. Costs and enrollmen
 | **PortSwigger Web Security Academy** | Free (materials/labs); optional BSCP cert ~$99 | Free account anytime | 100% free web security labs. |
 | **Professor Messer Security+** (YouTube) | Free | None; self-paced | Free video course for Security+ prep. |
 | **CompTIA Security+ (SY0-801)** | Exam voucher ~$439 (budget $450–$600 total) | Schedule exam when ready (Pearson VUE) | Primary credential target. Voucher valid for one attempt. |
+| **MIT xPRO Professional Certificate in Cybersecurity** | ~$7,750 | Enrolled (starts ~Jan 28, 2027) | 24-week structured program. Preferred path. |
 
-**Important:** A final decision on the 2027 training path and any paid commitments needs to be made by **December 15, 2026**. Calendar reminder set.
-
-This repo supports the Subatomik cybersecurity pivot plan. Consistency over intensity.
+This repo supports the Subatomik cybersecurity learning plan. Consistency over intensity.
