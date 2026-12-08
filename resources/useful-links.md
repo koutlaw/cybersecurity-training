@@ -32,7 +32,7 @@ Curated resources for staying current, visualizing threats, and supporting study
 - [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/certifications/cc) — Lightweight entry credential.
 - [CompTIA Security+](https://www.comptia.org/certifications/security) — Primary baseline cert.
 
-## Privacy & Policy (aligns with Subatomik / UX background)
+## Privacy & Policy 
 - [EFF Surveillance Self-Defense](https://ssd.eff.org/) — Practical privacy tools and guides.
 - [NIST Privacy Framework](https://www.nist.gov/privacy-framework) — Companion to the Cybersecurity Framework.
 
