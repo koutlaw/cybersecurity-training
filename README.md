@@ -6,7 +6,7 @@ Personal training repository for cybersecurity learning and skill development.
 **Focus:** Foundations → Security+ → hands-on labs → first role → specialization
 
 ## Structure
-- `/syllabus` — Year 1 and multi-year training plan
+- `/syllabus` — Year 1 plan and MIT xPRO syllabus
 - `/checklists` — Progress trackers and exam prep
 - `/pen-tests` — Notes, templates, and lab write-ups
 - `/resources` — Free learning paths, glossary, reading list, and references
@@ -14,6 +14,7 @@ Personal training repository for cybersecurity learning and skill development.
 
 ## Quick Links
 - [2027 Syllabus](syllabus/2027-syllabus.md)
+- [MIT xPRO Syllabus](syllabus/mit-xpro-syllabus.md)
 - [Security+ Checklist](checklists/security-plus-checklist.md)
 - [Lab Checklist](checklists/lab-checklist.md)
 - [Free Learning Path](resources/free-path.md)
