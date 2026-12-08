@@ -36,6 +36,24 @@ Curated resources for staying current, visualizing threats, and supporting study
 - [EFF Surveillance Self-Defense](https://ssd.eff.org/) — Practical privacy tools and guides.
 - [NIST Privacy Framework](https://www.nist.gov/privacy-framework) — Companion to the Cybersecurity Framework.
 
+## Conferences & Events
+- [DEF CON](https://defcon.org/) — The largest and most famous hacker conference (Las Vegas, August). Villages, talks, contests, and a strong community focus. Open to all levels.
+- [HOPE (Hackers On Planet Earth)](https://hope.net/) — Biannual conference in New York organized by 2600. Strong on privacy, activism, and technical talks. Historically very aligned with independent and privacy-focused work.
+- [Black Hat](https://www.blackhat.com/) — More industry/professional-oriented (also Las Vegas, usually right before DEF CON). Training + briefings.
+- [RSA Conference](https://www.rsaconference.com/) — Large industry and enterprise security conference.
+- [BSides](https://www.securitybsides.com/) — Community-driven, often free or low-cost local events worldwide. Great for networking and entry-level talks.
+- [ShmooCon](https://shmoocon.org/) — Popular East Coast conference (Washington DC area).
+- [LayerOne](https://www.layerone.org/) — Southern California conference with a strong hands-on vibe.
+
+## Organizations & Groups
+- [ISC2](https://www.isc2.org/) — Issuer of CISSP, CC, and other certifications. Strong professional community and local chapters.
+- [ISACA](https://www.isaca.org/) — Focus on audit, risk, governance, and control (CISA, CISM, etc.).
+- [OWASP](https://owasp.org/) — Open Web Application Security Project. Local chapters, free resources, and projects.
+- [Electronic Frontier Foundation (EFF)](https://www.eff.org/) — Digital rights and privacy advocacy. Relevant given the privacy/UX angle.
+- [2600](https://www.2600.com/) — Hacker quarterly and organizer of HOPE. Local meetings in many cities.
+- [Cybersecurity and Infrastructure Security Agency (CISA)](https://www.cisa.gov/) — U.S. government cyber agency; free training and resources.
+- Local meetups: Search Meetup or local BSides groups for NYC/northern NJ (e.g., NYC OWASP, various BSides events).
+
 ---
 
 Add more as you find them. Prefer primary sources and free/accessible materials.
